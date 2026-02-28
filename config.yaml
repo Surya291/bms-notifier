@@ -1,0 +1,10 @@
+urls:
+  - url: "https://in.bookmyshow.com/sports/super-8-match-12-icc-men-s-t20-wc-2026/ET00474002"
+    name: "Super 8 INDvWI"
+  - url: "https://in.bookmyshow.com/sports/icc-men-s-t20-world-cup-2026-semi-final-1-kolkata/ET00483392"
+    name: "Semi Final 1 - Kolkata"
+  - url: "https://in.bookmyshow.com/sports/icc-men-s-t20-world-cup-2026-semi-final-2/ET00474271"
+    name: "Semi Final 2 - Mumbai"
+
+polling_interval: 60  # seconds
+debug_mode: false  # Set to true for testing (notifies every poll), false for production (notifies only on changes)
